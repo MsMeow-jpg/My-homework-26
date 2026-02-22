@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>JavaScript Homework #26</title>
+</head>
+<body>
+
+  <!-- #1 Click tracking button -->
+  <button id="myButton">Click me</button>
+
+  <!-- #3 List for event delegation -->
+  <ul id="testList">
+    <li>Item 1</li>
+    <li>Item 2</li>
+    <li>Item 3</li>
+  </ul>
+
+  <!-- Connection JS -->
+  <script type="module">
+    import {
+      handleButtonClick,
+      trackMousePosition,
+      setupEventDelegation
+    } from './index.js';
+
+    // #1
+    handleButtonClick('myButton', 'Button clicked!');
+
+    // #2
+    trackMousePosition();
+
+    // #3
+    setupEventDelegation('#testList');
+  </script>
+
+</body>
+</html>
